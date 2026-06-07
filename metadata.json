@@ -1,0 +1,6 @@
+{
+  "name": "Login and Multi-Form Dashboard",
+  "description": "A refined, responsive system with secure client-side login, interactive multi-category forms, and styled with Tailwind CSS v4.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
